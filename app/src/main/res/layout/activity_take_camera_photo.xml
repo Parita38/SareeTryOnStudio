@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Home.TakeCameraPhotoActivity">
+
+    <com.google.android.material.button.MaterialButton
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/_50sdp"
+        android:layout_centerInParent="true"
+        android:textSize="@dimen/_14sdp"
+        android:text="Take Photo"
+        android:id="@+id/btn_take_photo"
+        android:textAllCaps="false"
+        android:visibility="gone"
+        android:backgroundTint="@color/purple"
+        android:fontFamily="@font/popins_bold"/>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/ll_add_photo"
+        android:layout_centerInParent="true"
+        android:layout_marginBottom="@dimen/_5sdp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Upload Your Photo"
+            android:textSize="@dimen/_14sdp"
+            android:textAlignment="center"
+            android:gravity="center"
+            android:padding="@dimen/_10sdp"
+            android:fontFamily="@font/popins_bold"
+            android:textColor="@android:color/black" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_1sdp"
+            android:layout_marginLeft="@dimen/_30sdp"
+            android:layout_marginRight="@dimen/_30sdp"
+            android:background="@color/light_gray"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            app:cardCornerRadius="@dimen/_10sdp"
+            app:cardBackgroundColor="@color/white"
+            app:cardElevation="0dp"
+            app:cardPreventCornerOverlap="false"
+            android:layout_margin="@dimen/_20sdp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:padding="@dimen/_30sdp"
+                android:layout_gravity="center">
+
+                <!-- Add Photo Button -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:visibility="gone"
+                    android:layout_marginRight="@dimen/_50sdp"
+                    android:id="@+id/ll_open_gallery">
+
+                    <RelativeLayout
+                        android:layout_width="@dimen/_70sdp"
+                        android:layout_height="@dimen/_70sdp">
+
+                        <de.hdodenhof.circleimageview.CircleImageView
+                            android:layout_width="@dimen/_70sdp"
+                            android:layout_height="@dimen/_70sdp"
+                            android:layout_gravity="center"
+                            android:layout_margin="@dimen/_2sdp"
+                            android:layout_centerInParent="true"
+                            android:backgroundTint="@color/red"
+                            android:background="@drawable/bg_image_border"
+                            android:id="@+id/selected_photo" />
+
+                        <ImageView
+                            android:id="@+id/add_photo_icon"
+                            android:layout_width="@dimen/_55sdp"
+                            android:layout_height="@dimen/_55sdp"
+                            android:layout_centerInParent="true"
+                            android:src="@drawable/ic_add_photo"
+                            android:padding="@dimen/_12sdp"
+                            app:tint="@android:color/white" />
+
+                        <!--                        <de.hdodenhof.circleimageview.CircleImageView-->
+                        <!--                            android:id="@+id/selected_photo"-->
+                        <!--                            android:layout_width="45dp"-->
+                        <!--                            android:layout_height="45dp"-->
+                        <!--                            android:layout_alignParentEnd="true"-->
+                        <!--                            android:src="@drawable/img_splash_screen"-->
+                        <!--                            android:padding="@dimen/_1sdp"-->
+                        <!--                            android:visibility="gone"-->
+                        <!--                            android:background="@drawable/bg_image_border" />-->
+
+                    </RelativeLayout>
+
+                    <TextView
+                        android:id="@+id/add_photo_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Add Photo"
+                        android:textSize="@dimen/_12sdp"
+                        android:fontFamily="@font/popins_medium"
+                        android:textColor="@android:color/black"
+                        android:layout_marginTop="8dp" />
+                </LinearLayout>
+
+                <!-- Take Photo Button -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:id="@+id/ll_open_camera"
+                    android:gravity="center">
+
+                    <RelativeLayout
+                        android:layout_width="@dimen/_70sdp"
+                        android:layout_height="@dimen/_70sdp">
+
+                        <de.hdodenhof.circleimageview.CircleImageView
+                            android:layout_width="@dimen/_70sdp"
+                            android:layout_height="@dimen/_70sdp"
+                            android:layout_gravity="center"
+                            android:layout_margin="@dimen/_2sdp"
+                            android:layout_centerInParent="true"
+                            android:backgroundTint="@color/red"
+                            android:background="@drawable/bg_image_border"
+                            android:id="@+id/selected_camera_photo" />
+
+
+                        <ImageView
+                            android:id="@+id/take_photo_icon"
+                            android:layout_width="@dimen/_55sdp"
+                            android:layout_height="@dimen/_55sdp"
+                            android:src="@drawable/ic_take_photo"
+                            android:padding="@dimen/_12sdp"
+                            android:layout_centerInParent="true"
+                            app:tint="@android:color/white" />
+
+                        <!--                        <de.hdodenhof.circleimageview.CircleImageView-->
+                        <!--                            android:id="@+id/selected_camera_photo"-->
+                        <!--                            android:layout_width="45dp"-->
+                        <!--                            android:layout_height="45dp"-->
+                        <!--                            android:visibility="gone"-->
+                        <!--                            android:layout_alignParentEnd="true"-->
+                        <!--                            android:src="@drawable/img_splash_screen"-->
+                        <!--                            android:padding="@dimen/_1sdp"-->
+                        <!--                            android:background="@drawable/bg_image_border" />-->
+
+                    </RelativeLayout>
+
+                    <TextView
+                        android:id="@+id/take_photo_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Take Photo"
+                        android:textSize="@dimen/_12sdp"
+                        android:fontFamily="@font/popins_medium"
+                        android:textColor="@android:color/black"
+                        android:layout_marginTop="8dp" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+
+    </LinearLayout>
+
+    <include layout="@layout/ll_toolbar"
+        android:id="@+id/ll_toolbar"/>
+
+</RelativeLayout>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/ll_main_root"
+    android:visibility="gone"
+    android:layout_gravity="center"
+    android:background="@color/black_90"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_margin="@dimen/_10sdp"
+        android:backgroundTint="@color/white"
+        android:background="@drawable/app_background_corner">
+        
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/_300sdp"
+            android:layout_weight="1"
+            android:backgroundTint="@android:color/transparent"
+            android:background="@drawable/app_background_corner"
+            android:clipToOutline="true"
+            android:adjustViewBounds="true"
+            android:id="@+id/img_theme_item"
+            android:layout_margin="@dimen/_10sdp" />
+
+        <com.razzaghimahdi78.dotsloading.linear.LoadingBiggy
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:dots_count="5"
+            app:dots_color="@color/purple"
+            app:dots_size="@dimen/_10sdp"
+            android:layout_gravity="center"/>
+
+        <ProgressBar
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_4sdp"
+            android:id="@+id/face_swap_progress"
+            style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+            android:progressDrawable="@drawable/curved_progress_bar"
+            android:layout_margin="@dimen/_10sdp" />
+
+        <TextView
+            android:id="@+id/txt_msg"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:layout_marginBottom="@dimen/_20sdp"
+            android:fontFamily="@font/popins_bold"
+            android:text="@string/ai_generating"
+            android:textAlignment="textStart"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_12sdp" />
+
+    </LinearLayout>
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottieView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        app:lottie_rawRes="@raw/dress_tryon_processing" />
+
+</FrameLayout>

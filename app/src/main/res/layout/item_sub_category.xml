@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/rl_subcategory"
+        android:gravity="center"
+        android:background="@drawable/app_background_gradiant"
+        android:backgroundTint="@color/yellow"
+        android:layout_marginRight="@dimen/_3sdp"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="saree"
+            android:paddingTop="1dp"
+            android:paddingBottom="1dp"
+            android:paddingLeft="@dimen/_5sdp"
+            android:paddingRight="@dimen/_5sdp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/popins_medium"
+            android:textSize="@dimen/_11sdp"
+            android:textAlignment="center"
+            android:id="@+id/txt_cat_name"/>
+
+    </RelativeLayout>
+
+</layout>

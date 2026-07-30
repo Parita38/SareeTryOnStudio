@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Home.SareeFaceSwapActivity">
+
+    <ImageView
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="?attr/actionBarSize"
+        android:src="@drawable/ic_arrow_back"
+        android:padding="@dimen/_8sdp"
+        android:id="@+id/ic_arrow_back"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                android:orientation="horizontal"
+                android:layout_marginLeft="@dimen/_7sdp"
+                android:layout_marginRight="@dimen/_7sdp"
+                tools:listitem="@layout/item_category_horizontal"
+                tools:itemCount="16"
+                android:id="@+id/recycler_saree_category"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_weight="1"
+                android:id="@+id/recycler_saree_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                tools:itemCount="2"
+                tools:listitem="@layout/ll_saree_image_list"
+                android:paddingStart="@dimen/_20sdp"
+                android:paddingEnd="@dimen/_20sdp"
+                android:orientation="horizontal"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:id="@+id/ll_count"
+                    android:layout_marginTop="@dimen/_5sdp"
+                    android:layout_marginBottom="@dimen/_5sdp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1"
+                        android:textColor="@color/red"
+                        android:fontFamily="@font/popins_medium"
+                        android:id="@+id/txt_item_count"
+                        android:textSize="@dimen/_13sdp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=" /50"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/popins_medium"
+                        android:id="@+id/txt_item_size"
+                        android:textSize="@dimen/_13sdp"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/ll_add_photo"
+                    android:layout_marginBottom="@dimen/_5sdp"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:layout_gravity="center">
+
+                        <!-- Add Photo Button -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:id="@+id/ll_open_gallery"
+                            android:layout_marginEnd="@dimen/_30sdp">
+
+                            <RelativeLayout
+                                android:layout_width="70dp"
+                                android:layout_height="70dp">
+
+                                <de.hdodenhof.circleimageview.CircleImageView
+                                    android:layout_width="70dp"
+                                    android:layout_height="70dp"
+                                    android:layout_gravity="center"
+                                    android:layout_margin="@dimen/_2sdp"
+                                    android:layout_centerInParent="true"
+                                    android:backgroundTint="@color/red"
+                                    android:background="@drawable/bg_image_border"
+                                    android:id="@+id/selected_photo" />
+
+                                <ImageView
+                                    android:id="@+id/add_photo_icon"
+                                    android:layout_width="55dp"
+                                    android:layout_height="55dp"
+                                    android:layout_centerInParent="true"
+                                    android:src="@drawable/ic_add_photo"
+                                    android:padding="12dp"
+                                    app:tint="@android:color/white" />
+
+                                <!--                        <de.hdodenhof.circleimageview.CircleImageView-->
+                                <!--                            android:id="@+id/selected_photo"-->
+                                <!--                            android:layout_width="45dp"-->
+                                <!--                            android:layout_height="45dp"-->
+                                <!--                            android:layout_alignParentEnd="true"-->
+                                <!--                            android:src="@drawable/img_splash_screen"-->
+                                <!--                            android:padding="@dimen/_1sdp"-->
+                                <!--                            android:visibility="gone"-->
+                                <!--                            android:background="@drawable/bg_image_border" />-->
+
+                            </RelativeLayout>
+
+                            <TextView
+                                android:id="@+id/add_photo_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Add Photo"
+                                android:textSize="@dimen/_12sdp"
+                                android:fontFamily="@font/popins_medium"
+                                android:textColor="@android:color/black"
+                                android:layout_marginTop="8dp" />
+                        </LinearLayout>
+
+                        <!-- Take Photo Button -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:id="@+id/ll_open_camera"
+                            android:gravity="center">
+
+                            <RelativeLayout
+                                android:layout_width="70dp"
+                                android:layout_height="70dp">
+
+                                <de.hdodenhof.circleimageview.CircleImageView
+                                    android:layout_width="70dp"
+                                    android:layout_height="70dp"
+                                    android:layout_gravity="center"
+                                    android:layout_margin="@dimen/_2sdp"
+                                    android:layout_centerInParent="true"
+                                    android:backgroundTint="@color/red"
+                                    android:background="@drawable/bg_image_border"
+                                    android:id="@+id/selected_camera_photo" />
+
+
+                                <ImageView
+                                    android:id="@+id/take_photo_icon"
+                                    android:layout_width="55dp"
+                                    android:layout_height="55dp"
+                                    android:src="@drawable/ic_take_photo"
+                                    android:padding="12dp"
+                                    android:layout_centerInParent="true"
+                                    app:tint="@android:color/white" />
+
+                                <!--                        <de.hdodenhof.circleimageview.CircleImageView-->
+                                <!--                            android:id="@+id/selected_camera_photo"-->
+                                <!--                            android:layout_width="45dp"-->
+                                <!--                            android:layout_height="45dp"-->
+                                <!--                            android:visibility="gone"-->
+                                <!--                            android:layout_alignParentEnd="true"-->
+                                <!--                            android:src="@drawable/img_splash_screen"-->
+                                <!--                            android:padding="@dimen/_1sdp"-->
+                                <!--                            android:background="@drawable/bg_image_border" />-->
+
+                            </RelativeLayout>
+
+                            <TextView
+                                android:id="@+id/take_photo_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Take Photo"
+                                android:textSize="@dimen/_12sdp"
+                                android:fontFamily="@font/popins_medium"
+                                android:textColor="@android:color/black"
+                                android:layout_marginTop="8dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+            </LinearLayout>
+            <com.google.android.material.button.MaterialButton
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_50sdp"
+                android:backgroundTint="@color/light_gray"
+                android:text="See The Magic"
+                android:textAllCaps="false"
+                android:fontFamily="@font/popins_medium"
+                android:textSize="@dimen/_14sdp"
+                android:layout_marginLeft="@dimen/_20sdp"
+                android:layout_marginRight="@dimen/_20sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:id="@+id/btn_see_the_magic"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+
+</LinearLayout>

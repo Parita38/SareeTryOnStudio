@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Saree\'s Studio</string>
+    <string name="app_name_splash">AI\nVastr</string>
+    <string name="magic_process">Hold on tight, your saree try on magic is on its way!</string>
+    <string name="saving">Saving...</string>
+    <string name="smile_your_virtual_try_on_begins_now">Smile! Your virtual try-on begins now!</string>
+    <string name="ai_generating">"AI is generating results for you... "</string>
+    <string name="ai_master_peace_is_ready">"Your AI masterpiece is almost ready..."</string>
+    <string name="please_wait_moment">"Please wait for a moment..."</string>
+    <string name="no_clear_photo_detect">Photo not clear!</string>
+    <string name="no_body_detect_msg">Please stand upright in a well-lit area and ensure your entire body is visible in the frame.</string>
+    <string name="ok">Ok</string>
+    <string name="fetching_data">Fetching Data...</string>
+    <string name="uploading_your_photo">Uploading your Photo please wait a moment...</string>
+    <string name="server_busy">Server Busy!</string>
+    <string name="server_traffic">We\'re experiencing high traffic at the moment. Please try again in a few minutes.</string>
+</resources>
